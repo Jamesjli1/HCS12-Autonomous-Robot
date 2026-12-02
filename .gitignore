@@ -1,0 +1,11 @@
+bin/
+cmd/
+*.abs
+*.elf
+*.map
+*.s19
+*.o
+*.obj
+*.err
+*.bak
+coe538robot.MOV
